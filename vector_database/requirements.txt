@@ -1,0 +1,16 @@
+sentence-transformers>=2.2.2
+torch
+chromadb
+rank-bm25
+langchain-core
+langchain-community
+unstructured
+chardet
+emoji
+nltk
+sentencepiece
+google-generativeai
+typing
+rich
+fastapi[standard]
+uvicorn[standard]
